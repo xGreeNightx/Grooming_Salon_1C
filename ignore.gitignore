@@ -1,0 +1,15 @@
+# Временные файлы и локальный кэш 1С
+*.cdn
+*.cfl
+*.v8i
+*.v8updates
+*.v8lc
+
+# Настройки IDE
+.settings/
+bin/
+.git_hooks/
+
+# Системные файлы Windows
+Thumbs.db
+Desktop.ini

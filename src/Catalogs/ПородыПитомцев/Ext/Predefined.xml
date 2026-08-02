@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="0243555e-d9cc-489d-85e5-95f77b8946cd">
+		<Name>Кошки</Name>
+		<Code>000000001</Code>
+		<Description>Кошки</Description>
+		<IsFolder>true</IsFolder>
+	</Item>
+	<Item id="a2c0a6b8-6aa0-444d-a165-1b1f95c6b114">
+		<Name>Собаки</Name>
+		<Code>000000002</Code>
+		<Description>Собаки</Description>
+		<IsFolder>true</IsFolder>
+	</Item>
+</PredefinedData>
